@@ -151,5 +151,31 @@ rtsp://223.99.188.13/PLTV/88888888/224/3221227485/100001000000000600000000087879
 rtsp://223.99.188.13/PLTV/88888888/224/3221227483/10000100000000060000000008787938_0.smil
 #EXTINF:-1 tvg-name="都市剧场" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/都市剧场.png" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="其他频道",都市剧场
 rtsp://223.99.188.13/PLTV/88888888/224/3221227494/10000100000000060000000008788019_0.smil
+#EXTINF:-1 tvg-name="临沂综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/临沂.png" catchup="append" catchup-source="rtsp://223.99.188.13/PLTV/88888888/224/3221225836/10000100000000060000000001376776_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="山东频道",临沂综合
+rtsp://223.99.188.13/PLTV/88888888/224/3221225836/10000100000000060000000001376776_0.smil
+#EXTINF:-1 tvg-name="临沂经济" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/临沂.png" catchup="append" catchup-source="rtsp://223.99.188.13/PLTV/88888888/224/3221226126/10000100000000060000000001965574_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="山东频道",临沂经济生活
+rtsp://223.99.188.13/PLTV/88888888/224/3221226126/10000100000000060000000001965574_0.smil
+#EXTINF:-1 tvg-name="兰陵公共" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/临沂兰陵.png" catchup="append" catchup-source="rtsp://223.99.188.13/PLTV/88888888/224/3221227376/10000100000000060000000006851136_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="山东频道",兰陵公共
+rtsp://223.99.188.13/PLTV/88888888/224/3221227376/10000100000000060000000006851136_0.smil
+#EXTINF:-1 tvg-name="兰陵综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/临沂兰陵.png" catchup="append" catchup-source="rtsp://223.99.188.13/PLTV/88888888/224/3221226453/10000100000000060000000003353387_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="山东频道",兰陵综合
+rtsp://223.99.188.13/PLTV/88888888/224/3221226453/10000100000000060000000003353387_0.smil
+#EXTINF:-1 tvg-name="临沭综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/临沂临沭.png" catchup="append" catchup-source="rtsp://223.99.188.13/PLTV/88888888/224/3221227327/10000100000000060000000006656368_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="山东频道",临沭综合
+rtsp://223.99.188.13/PLTV/88888888/224/3221227327/10000100000000060000000006656368_0.smil
+#EXTINF:-1 tvg-name="沂南综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/临沂沂南.png" catchup="append" catchup-source="rtsp://223.99.188.13/PLTV/88888888/224/3221227351/10000100000000060000000006907749_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="山东频道",沂南综合
+rtsp://223.99.188.13/PLTV/88888888/224/3221227351/10000100000000060000000006907749_0.smil
+#EXTINF:-1 tvg-name="沂水生活" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/临沂沂水.png" catchup="append" catchup-source="rtsp://223.99.188.13/PLTV/88888888/224/3221227360/10000100000000060000000006942237_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="山东频道",沂水生活
+rtsp://223.99.188.13/PLTV/88888888/224/3221227360/10000100000000060000000006942237_0.smil
+#EXTINF:-1 tvg-name="沂水综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/临沂沂水.png" catchup="append" catchup-source="rtsp://223.99.188.13/PLTV/88888888/224/3221227357/10000100000000060000000006942236_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="山东频道",沂水综合
+rtsp://223.99.188.13/PLTV/88888888/224/3221227357/10000100000000060000000006942236_0.smil
+#EXTINF:-1 tvg-name="河东综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/临沂河东.png" catchup="append" catchup-source="rtsp://223.99.188.13/PLTV/88888888/224/3221227436/10000100000000060000000008472616_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="山东频道",河东综合
+rtsp://223.99.188.13/PLTV/88888888/224/3221227436/10000100000000060000000008472616_0.smil
+#EXTINF:-1 tvg-name="莒南综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/临沂莒南.png" catchup="append" catchup-source="rtsp://223.99.188.13/PLTV/88888888/224/3221227359/10000100000000060000000006519757_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="山东频道",莒南综合
+rtsp://223.99.188.13/PLTV/88888888/224/3221227359/10000100000000060000000006519757_0.smil
+#EXTINF:-1 tvg-name="蒙阴综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/临沂蒙阴.png" catchup="append" catchup-source="rtsp://223.99.188.13/PLTV/88888888/224/3221226452/10000100000000060000000003353386_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="山东频道",蒙阴综合
+rtsp://223.99.188.13/PLTV/88888888/224/3221226452/10000100000000060000000003353386_0.smil
+#EXTINF:-1 tvg-name="红色影视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/临沂沂南.png" catchup="append" catchup-source="rtsp://223.99.188.13/PLTV/88888888/224/3221227385/10000100000000060000000006907751_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="山东频道",红色影视
+rtsp://223.99.188.13/PLTV/88888888/224/3221227385/10000100000000060000000006907751_0.smil
+
+
 
 
